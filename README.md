@@ -1,7 +1,7 @@
 
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123B5D,100:06B6D4&height=220&section=header&text=RIFQI%20MAULANA%20YUSUP&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Student%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:450A0A,100:DC2626&height=220&section=header&text=RIFQI%20MAULANA%20YUSUP&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Student%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
 </p>
 
 <!-- ================= INTRODUCTION ================= -->
@@ -9,19 +9,19 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Frontend+Developer;Building+Modern+Web+Interfaces;Exploring+Next.js+%26+Vue.js;Turning+Ideas+Into+Digital+Experiences" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=550&lines=Frontend+Developer;Building+Modern+Web+Interfaces;Exploring+Next.js+%26+Vue.js;Turning+Ideas+Into+Digital+Experiences" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rifqimaull47&label=PROFILE%20VIEWS&color=0EA5E9&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=rifqimaull47&label=PROFILE%20VIEWS&color=DC2626&style=flat-square" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Rifqi Maulana Yusup**, a student and aspiring Frontend Developer with a passion for creating modern and engaging web experiences.
+I'm **Rifqi Maulana Yusup**, a student and aspiring Frontend Developer passionate about creating modern and engaging web experiences.
 
 I enjoy transforming ideas into interactive, responsive, and user-friendly interfaces. My focus is on combining clean code, thoughtful design, and smooth user experiences.
 
@@ -64,7 +64,7 @@ I enjoy transforming ideas into interactive, responsive, and user-friendly inter
   <tr>
     <td width="50%">
       <h3>🌐 Personal Portfolio</h3>
-      <p>A personal portfolio website designed to showcase my projects, technical skills, and development journey through a modern and responsive interface.</p>
+      <p>A personal portfolio website showcasing my projects, technical skills, and development journey through a modern and responsive interface.</p>
       <strong>Tech Stack</strong>
       <p>Vue.js</p>
     </td>
@@ -87,18 +87,16 @@ I enjoy transforming ideas into interactive, responsive, and user-friendly inter
 
 ---
 
-
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=rifqimaull47&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rifqimaull47&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=rifqimaull47&show_icons=true&theme=dark&hide_border=true&bg_color=0D0D0F&title_color=EF4444&icon_color=EF4444&text_color=FFFFFF" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rifqimaull47&layout=compact&theme=dark&hide_border=true&bg_color=0D0D0F&title_color=EF4444&text_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img width="85%" src="https://streak-stats.demolab.com?user=rifqimaull47&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+  <img width="85%" src="https://streak-stats.demolab.com?user=rifqimaull47&theme=dark&hide_border=true&background=0D0D0F&ring=EF4444&fire=DC2626&currStreakLabel=EF4444&sideLabels=FFFFFF&dates=999999" />
 </p>
-
 
 ---
 
@@ -106,13 +104,13 @@ I enjoy transforming ideas into interactive, responsive, and user-friendly inter
 
 <p align="center">
   <a href="https://github.com/rifqimaull47">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-0D0D0F?style=for-the-badge&logo=github&logoColor=EF4444" />
   </a>
   <a href="https://instagram.com/ikyyy0_o">
-    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+    <img src="https://img.shields.io/badge/Instagram-0D0D0F?style=for-the-badge&logo=instagram&logoColor=EF4444" />
   </a>
   <a href="mailto:rifqimaulll67@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+    <img src="https://img.shields.io/badge/Gmail-0D0D0F?style=for-the-badge&logo=gmail&logoColor=EF4444" />
   </a>
 </p>
 
@@ -130,5 +128,5 @@ I enjoy transforming ideas into interactive, responsive, and user-friendly inter
 
 <!-- ================= FOOTER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123B5D,100:06B6D4&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:450A0A,100:DC2626&height=120&section=footer" width="100%" />
 </p>
