@@ -1,49 +1,81 @@
-# 👋 Hi, I'm Rifqi Maulana
+# 👋 Hi, I'm Rifqi Maulana Yusup
 
-💻 **Student Developer** with a strong interest in building modern and scalable web applications  
-🚀 Passionate about both **Frontend & Backend Development**  
-🌱 Currently exploring **Vue.js, Node.js, and RESTful API Development**
+### 💻 Student Developer | Full-Stack Web Development Enthusiast
 
----
+I'm a passionate student developer who enjoys building modern, responsive, and user-friendly web applications.
 
-## 🚀 Tech Stack
+I have an interest in both **Frontend and Backend Development**, with a focus on creating practical solutions through clean code and thoughtful design.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-</p>
+- 🌱 Currently learning **Next.js, Vue.js, Node.js, and RESTful API Development**
+- 💡 Interested in modern web technologies and scalable application architecture
+- 🚀 Always exploring new tools and improving my development skills
+- 🎯 Focused on growing as a Full-Stack Web Developer
 
 ---
 
-## 🔥 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-🚀 **Personal Portfolio Website**  
-Built using Vue.js to showcase my projects, skills, and experience in a clean UI  
+### Frontend Development
 
-📚 **Student Management System**  
-Backend-focused CRUD application with REST API for managing student data  
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,vue,nextjs,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,vue,nextjs,react,bootstrap,tailwind)" /> \</p>
 
----
+### Backend Development
 
-## 📫 Connect With Me
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,php,laravel](https://skillicons.dev/icons?i=nodejs,php,laravel)" /> \</p>
 
-<p>
-  <a href="https://instagram.com/ikyyy0_o" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-ff69b4?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rifqimaulll67@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/rifqimaull47" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+### Database & Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode,postman)" /> \</p>
 
 ---
 
-## ✨ Motto
+## 🚀 Featured Projects
 
-> *Keep learning, keep building, and never stop improving.*
+### 🌐 Personal Portfolio Website
+
+A personal portfolio website designed to showcase my projects, technical skills, and development journey through a clean and responsive interface.
+
+**Tech:** Vue.js
+
+### 📚 Student Management System
+
+A backend-focused application featuring CRUD operations and RESTful API integration for managing student information efficiently.
+
+**Tech:** Node.js, REST API, MySQL
+
+### 🏢 Artha Global Certification
+
+A company profile website redesign project focused on improving user experience, visual consistency, and responsive web design.
+
+**Tech:** Next.js, TypeScript, Supabase
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rifqimaull47&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=rifqimaull47\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rifqimaull47&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rifqimaull47\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=rifqimaull47&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=rifqimaull47\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p>   \<a href="[https://instagram.com/ikyyy0_o](https://instagram.com/ikyyy0_o)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="mailto\:rifqimaulll67\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/rifqimaull47](https://github.com/rifqimaull47)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+## ✨ Developer Mindset
+
+> "Great things are built one line of code at a time. Keep learning, keep building, and never stop improving."
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" />
+\</p>
